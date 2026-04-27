@@ -21,12 +21,15 @@ export default function TodoApp() {
       setInpVal("");
     }
   };
-  const deleteTodo = () => {};
+  const deleteTodo = (id) => {
+    setTodos((prevTodos) => prevTodos.filter((todo) => todo.id !== id));
+  };
+
   const changeFilter = () => {};
   return (
     <div className="flex flex-col items-center mt-8">
       <TodoForm inpVal={inpVal} setInpVal={setInpVal} addTodo={addTodo} />
-      <TodoList listOfTodos={todos} />
+      <TodoList listOfTodos={todos} deleteTodo={deleteTodo} />
     </div>
   );
 }
