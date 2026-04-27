@@ -1,9 +1,10 @@
 import React, { useState } from "react";
 import TodoForm from "./TodoForm";
 import TodoList from "./TodoList";
+import useLocalStorage from "../Hooks/useLocalStorage";
 
 export default function TodoApp() {
-  const [todos, setTodos] = useState([]);
+  const [todos, setTodos] = useLocalStorage("todos",[]);
   const [inpVal, setInpVal] = useState("");
   const [filter, setFilter] = useState("all");
 
