@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import TodoForm from './TodoForm'
+import TodoList from './TodoList'
 
 export default function TodoApp() {
     const [todos,setTodos] = useState([])
@@ -7,7 +8,7 @@ export default function TodoApp() {
     const [filter,setFilter] = useState("all")
 
     const addTodo =()=>{
-       if(!todos.trim()){
+       if(!inpVal.trim()){
         return;
        }else{
         const newTodo= {
@@ -29,6 +30,7 @@ export default function TodoApp() {
   return (
     <div>
         <TodoForm inpVal={inpVal} setInpVal={setInpVal} addTodo={addTodo}/>
+        <TodoList listOfTodos={todos}/>
     </div>
   )
 }
