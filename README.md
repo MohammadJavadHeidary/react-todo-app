@@ -1,16 +1,27 @@
-# React + Vite
+# 📝 Modern React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A feature-rich, clean, and responsive Todo Application built with **React**, **Tailwind CSS**, and **LocalStorage** for data persistence.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **CRUD Operations**: Add, read, and delete tasks easily.
+- **Task Filtering**: Filter tasks by *All*, *Active*, *Completed*, and *Favorites*.
+- **Persistence**: Your tasks are saved in the browser's `localStorage` using a **Custom React Hook**.
+- **Favorites System**: Mark important tasks as favorites with a single click.
+- **Responsive Design**: Fully responsive UI styled with Tailwind CSS.
+- **Clean Architecture**: Organized folder structure with reusable components and custom hooks.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: [React.js](https://reactjs.org/) (Vite)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [React Icons](https://react-icons.github.io/react-icons/)
+- **State Management**: React Hooks (`useState`, `useEffect`)
+- **Persistence**: Custom `useLocalStorage` hook
 
-## Expanding the ESLint configuration
+## 📦 Installation & Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   
