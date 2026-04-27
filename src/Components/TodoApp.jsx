@@ -15,6 +15,7 @@ export default function TodoApp() {
         id: Date.now(),
         text: inpVal.slice(0, 25),
         completed: false,
+        favorite: false,
       };
       setTodos([...todos, newTodo]);
 
@@ -24,12 +25,28 @@ export default function TodoApp() {
   const deleteTodo = (id) => {
     setTodos((prevTodos) => prevTodos.filter((todo) => todo.id !== id));
   };
+  const toggleTodo = (id) => {
+    setTodos((prevTodos) =>
+      prevTodos.map((todo) =>
+        todo.id === id ? { ...todo, completed: !todo.completed } : todo,
+      ),
+    );
+  };
+  const favoriteTodo = (id) => {
+    setTodos((prevTodos) =>
+      prevTodos.map((todo) =>
+        todo.id === id ? { ...todo, favorite: !todo.favorite } : todo,
+      ),
+    );
+  };
 
-  const changeFilter = () => {};
+  const changeFilter = () => {
+    
+  };
   return (
     <div className="flex flex-col items-center mt-8">
       <TodoForm inpVal={inpVal} setInpVal={setInpVal} addTodo={addTodo} />
-      <TodoList listOfTodos={todos} deleteTodo={deleteTodo} />
+      <TodoList listOfTodos={todos} deleteTodo={deleteTodo} toggleTodo={toggleTodo} favoriteTodo={favoriteTodo} />
     </div>
   );
 }
